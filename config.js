@@ -11,7 +11,7 @@ const CONFIG = {
   App名稱: "我的保養品小幫手",
 
   // ③ Teachable Machine 的模型連結
-  //    範例：https://teachablemachine.withgoogle.com/models/oVJspiKyu/
+  //    範例："https://teachablemachine.withgoogle.com/models/oVJspiKyu/"
   模型連結: "",
 
   // ④ 告訴 AI 它要扮演什麼角色
